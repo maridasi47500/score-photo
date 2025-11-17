@@ -3,6 +3,9 @@
 <%= render @piece %>
 
 <div>
+<%if user_signed_in?%>
+  <%= link_to "post about this piece", newpost_piece_path(@piece) %> |
+<%end%>
   <%= link_to "Edit this piece", edit_piece_path(@piece) %> |
   <%= link_to "Back to pieces", pieces_path %>
 

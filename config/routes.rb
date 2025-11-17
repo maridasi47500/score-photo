@@ -4,7 +4,11 @@ Rails.application.routes.draw do
   get "welcome/index"
   resources :lefthandtechniques
   resources :bowingtechniques
-  resources :pieces
+  resources :pieces do 
+    member do
+      get "newpost"
+    end
+  end
   resources :epoches
   resources :composers do
     member do

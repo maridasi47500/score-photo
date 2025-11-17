@@ -1,32 +1,23 @@
-<div id="<%= dom_id post %>">
-  <p>
-    <strong>User:</strong>
-    <%= post.user_id %>
-  </p>
+  <div class="col">
+    <div class="card">
+      <img src="<%=post.vid%>" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">
+    <%= post.user.email %>
+ vous montre
+    <%= post.piece.title %>
+    en 
+    <%= post.country.name %>
+ et poste 
+    en 
+    <%= post.spokenlanguage.name %>
 
-  <p>
-    <strong>Country:</strong>
-    <%= post.country_id %>
-  </p>
-
-  <p>
+</h5>
+        <p class="card-text">
     <strong>Content:</strong>
     <%= post.content %>
   </p>
 
-  <p>
-    <strong>Vid:</strong>
-    <%= post.vid %>
-  </p>
-
-  <p>
-    <strong>Piece:</strong>
-    <%= post.piece_id %>
-  </p>
-
-  <p>
-    <strong>Spokenlanguage:</strong>
-    <%= post.spokenlanguage_id %>
-  </p>
-
-</div>
+      </div>
+    </div>
+  </div>

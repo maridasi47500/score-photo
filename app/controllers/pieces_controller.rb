@@ -1,5 +1,5 @@
 class PiecesController < ApplicationController
-  before_action :set_piece, only: %i[ show edit update destroy ]
+  before_action :set_piece, only: %i[ show edit update destroy newpost ]
 
   # GET /pieces or /pieces.json
   def index
@@ -11,6 +11,9 @@ class PiecesController < ApplicationController
   end
 
   # GET /pieces/new
+  def newpost
+    @post = Post.new(piece_id: @piece.id, user_id: current_user.try(:id), country_id: current_user.try(:country_id))
+  end
   def new
     @piece = Piece.new
   end

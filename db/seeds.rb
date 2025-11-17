@@ -23,7 +23,7 @@ lefthand=Lefthandtechnique.find_or_create_by(name: "vibrato")
 lefthand=Lefthandtechnique.find_or_create_by(name: "shifting")
 lefthand=Lefthandtechnique.find_or_create_by(name: "fluency")
 lefthand=Lefthandtechnique.find_or_create_by(name: "moving aorund")
-score=debussy.pieces.create(name: "la mer")
+score=debussy.pieces.create(title: "la mer")
 ISO3166::Country.all_translated.each do |country|
     mycountry=Country.find_or_create_by(name: country) 
 end

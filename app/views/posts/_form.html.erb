@@ -12,18 +12,17 @@
   <% end %>
 
   <div>
-    <%= form.label :user_id, style: "display: block" %>
-    <%= form.number_field :user_id %>
+    <%= form.hidden_field :user_id %>
   </div>
 
   <div>
     <%= form.label :country_id, style: "display: block" %>
-    <%= form.number_field :country_id %>
+    <%= form.select :country_id, Country.all.collect{|h|[h.name, h.id]} %>
   </div>
 
   <div>
     <%= form.label :content, style: "display: block" %>
-    <%= form.text_field :content %>
+    <%= form.text_area :content %>
   </div>
 
   <div>
@@ -32,13 +31,12 @@
   </div>
 
   <div>
-    <%= form.label :piece_id, style: "display: block" %>
-    <%= form.number_field :piece_id %>
+    <%= form.hidden_field :piece_id %>
   </div>
 
   <div>
-    <%= form.label :spokenlanguage_id, style: "display: block" %>
-    <%= form.number_field :spokenlanguage_id %>
+
+    <%#= form.hidden_field :spokenlanguage_id %>
   </div>
 
   <div>
